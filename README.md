@@ -1,5 +1,7 @@
 # TrueCost
 
+> **This is an old copy.** The maintained version is [truecost4env/truecost-chrome-extension](https://github.com/truecost4env/truecost-chrome-extension). This repo is archived (read-only).
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Chrome Extension](https://img.shields.io/badge/Platform-Chrome-yellow.svg)](https://developer.chrome.com/docs/extensions/)
 
